@@ -1,1 +1,37 @@
+/* Global styles for prototype */
+:root{
+  --bg:#f7f8fb;
+  --text:#1c1d22;
+  --muted:#666b77;
+  --primary:#0d6efd;
+  --border:#e5e7ef;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  color:var(--text);
+  background:var(--bg);
+}
+a{color:inherit}
+button{
+  background:var(--primary);
+  color:#fff;
+  border:none;
+  border-radius:6px;
+  padding:8px 12px;
+  cursor:pointer;
+}
+button:disabled{opacity:.6;cursor:not-allowed}
+input{
+  border:1px solid var(--border);
+  border-radius:6px;
+  padding:8px 10px;
+}
+
+.main .content{max-width:1000px;margin:0 auto;padding:0 16px 32px}
+h1,h2,h3{margin:8px 0}
+p{color:var(--muted)}
 /* You can add global styles to this file, and also import other style files */
